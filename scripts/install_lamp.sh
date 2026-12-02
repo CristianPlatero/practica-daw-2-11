@@ -1,10 +1,12 @@
 #!/bin/bash
 
 # Control de errores y muestra de comandos antes de ejecutar
-set -ex
+set -e
 
 # Carga las variables del .env en el script
 source .env
+set -x
+
 
 # Actualizar la lista de paquetes y sistema
 echo "Actualizando el sistema..."

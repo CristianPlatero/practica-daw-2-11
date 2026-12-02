@@ -1,6 +1,12 @@
 #!/bin/bash
-set -ex
+
+# Control de errores y muestra de comandos antes de ejecutar
+set -e
+
+# Carga las variables del .env en el script
 source .env
+set -x
+
 
 # ---------- 1. Descargar WordPress y copiarlo a su propio directorio ----------
 echo "Descargando WordPress..."
