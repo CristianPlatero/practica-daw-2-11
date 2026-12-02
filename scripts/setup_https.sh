@@ -39,8 +39,8 @@ a2ensite default-ssl
 echo "Comprobando la sintaxis de Apache..."
 apache2ctl configtest
 
-echo "Recargando Apache..."
-systemctl reload apache2
+echo "Reiniciando Apache..."
+systemctl restart apache2
 
 # ---------- Comprobar que funciona ----------
 if systemctl is-active --quiet apache2; then
